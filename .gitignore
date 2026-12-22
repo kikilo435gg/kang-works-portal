@@ -1,0 +1,16 @@
+# Keep ALL editable plaintext source & local tools strictly on this PC (NEVER push to public GitHub Pages repo!)
+src/
+.env
+.env.local
+.env.*.local
+build-github-vault.mjs
+package.json
+README.md
+一键加密并发布.bat
+dist/
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
